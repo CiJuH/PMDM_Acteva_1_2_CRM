@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutFormulario"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:paddingTop="32dp"
+    android:paddingBottom="32dp"
+    android:background="@color/fondo_suave">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/campoNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre completo"
+            android:inputType="textPersonName|textCapWords"
+            android:padding="12dp"
+            android:background="@drawable/rounded_edittext"
+            android:textSize="18sp"
+            android:fontFamily="@font/roboto_regular"/>
+
+        <EditText
+            android:id="@+id/campoCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correo electrónico"
+            android:padding="12dp"
+            android:background="@drawable/rounded_edittext"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/roboto_regular"/>
+
+        <EditText
+            android:id="@+id/campoTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teléfono"
+            android:padding="12dp"
+            android:background="@drawable/rounded_edittext"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/roboto_regular"/>
+
+        <Button
+            android:id="@+id/botonGuardarCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:fontFamily="@font/roboto_regular"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

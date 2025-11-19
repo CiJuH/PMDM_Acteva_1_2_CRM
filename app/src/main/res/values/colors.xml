@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fondo_suave">#F5F5F5</color>
+
+    <!-- Primarios -->
+    <color name="colorPrimary">#9C27B0</color>
+    <color name="colorPrimaryDark">#7B1FA2</color> <!-- versión más oscura para status bar y toolbar -->
+    <color name="colorAccent">#E040FB</color> <!-- para botones, highlights y FAB -->
+
+    <!-- Grises -->
+    <color name="gray">#757575</color> <!-- textos secundarios -->
+    <color name="gray_light">#BDBDBD</color> <!-- bordes, hint text, separadores -->
+</resources>
+
