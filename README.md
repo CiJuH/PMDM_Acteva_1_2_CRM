@@ -54,13 +54,16 @@ Aplicación sencilla de gestión de clientes desarrollada en Android con Kotlin.
 
 Aquí puedes incluir las imágenes de la app:
 
-- Pantalla principal:  
+- Pantalla principal (sin clientes):  
   ![Pantalla principal](imagenes/img1.png)
 
 - Formulario de cliente:  
   ![Formulario](imagenes/img2.png)
 
-- Mensaje de cliente eliminado:  
+- Pantalla principal (cliente creado):
+  ![Pantalla principal con cliente](imagenes/img5.png)
+  
+- Mensaje de confirmación de eliminación de cliente:  
   ![Eliminar cliente](imagenes/img3.png)
 
 ---
